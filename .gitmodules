@@ -4,3 +4,9 @@
 [submodule "planner/3d_gb_optimizer"]
 	path = planner/3d_gb_optimizer
 	url = https://github.com/unicorn-racing/ur-globalplan-3d.git
+[submodule "state_estimation/TDF-Loc"]
+	path = state_estimation/TDF-Loc
+	url = https://github.com/unicorn-racing/TDF-Loc.git
+[submodule "perception/RA-Track"]
+	path = perception/RA-Track
+	url = https://github.com/unicorn-racing/RA-Track.git

@@ -7,7 +7,8 @@ ICRA 2026 제27회 RoboRacer 자율주행 대회 **1위** 스택(UNICORN Racing,
 
 | 모듈 | 무엇 |
 |---|---|
-| 상태 추정 | GLIL(3D 지도 위 라이다·IMU 위치 추정) — 공개 저장소가 아니라 포함하지 않음 |
+| 상태 추정 | `state_estimation/TDF-Loc` = [TDF-Loc](https://github.com/unicorn-racing/TDF-Loc) (submodule, 3D 지도 위 라이다·IMU 위치 추정). `stack_master`는 아직 GLIL(비공개)을 띄운다 — TDF-Loc으로 바꾸는 일이 남음 |
+| 인지 | `perception/RA-Track` = [RA-Track](https://github.com/unicorn-racing/RA-Track) (submodule, 2.5D 지도 기반 상대 차 검출 + 레이스라인 기반 추적). `detection:=true`는 아직 옛 `ra_imm`을 띄운다 — `ra_track`으로 바꾸는 일이 남음 |
 | 예측 | `prediction/gp_traj_predictor` |
 | 전역 계획 | `planner/3d_gb_optimizer` = [ur-globalplan-3d](https://github.com/unicorn-racing/ur-globalplan-3d) (submodule) |
 | 지역 계획 | `planner/fast_sqp_planner`, `spliner`, `recovery_spliner` |

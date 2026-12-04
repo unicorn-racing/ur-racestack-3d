@@ -3,7 +3,8 @@
 **English** · [한국어](README.ko.md)
 
 > Imported from the lab stack (`NOTICE.md`). The ROS 1 sensor drivers live on the `ros1` branch of the org's driver
-> repositories (`sensors/README.md`); GLIL and 2.5D detection are not public. The ROS 2 Rust stack is
+> repositories (`sensors/README.md`). Localization and opponent tracking come as submodules: TDF-Loc and RA-Track
+> (their launch files are not wired into `stack_master` yet; see below). GLIL and the older 2.5D detection are not public. The ROS 2 Rust stack is
 > [ur-racestack](https://github.com/unicorn-racing/ur-racestack).
 
 <p align="center">
@@ -27,8 +28,8 @@ It extends our 2D stack from ICRA 2025 (2nd place, [race highlight](https://www.
 
 | Module | Description |
 |--------|-------------|
-| State estimation | [GLIL](./state_estimation/GLIL_unicorn_racing) — LiDAR-inertial localization on a 3D prior map |
-| Perception | opponent detection and tracking from an external package (`ra_imm`), enabled with `detection:=true` in `3d_base_system.launch` |
+| State estimation | [TDF-Loc](https://github.com/unicorn-racing/TDF-Loc) (`state_estimation/TDF-Loc`, submodule) — LiDAR-inertial localization on a 3D prior map. `stack_master` still launches GLIL (`SE/glil_only.launch`, not public); switching it to TDF-Loc is open |
+| Perception | [RA-Track](https://github.com/unicorn-racing/RA-Track) (`perception/RA-Track`, submodule) — 2.5D prior-map opponent detection and raceline-aware tracking. `3d_base_system.launch` (`detection:=true`) still includes the older `ra_imm`; switching it to `ra_track` is open |
 | Prediction | [gp_traj_predictor](./prediction/gp_traj_predictor/README.md) — Gaussian-process opponent trajectory prediction |
 | Global planning | [3d_gb_optimizer](./planner/3d_gb_optimizer/README.md) — 3D track generation, time-optimal racing line, GGV diagrams |
 | Local planning | [fast_sqp_planner](./planner/fast_sqp_planner/README.md), [spliner](./planner/spliner/README.md#static-avoidance-3d_static_avoidance_nodepy) (static obstacle avoidance), [recovery_spliner](./planner/recovery_spliner/README.md), [start_quintic](./planner/spliner/README.md#start-planner-start_quintic_nodepy) (start planner) |
