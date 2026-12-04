@@ -1,0 +1,6 @@
+[submodule "f110_utils/libs/ccma"]
+	path = f110_utils/libs/ccma
+	url = https://github.com/ForzaETH/ccma.git
+[submodule "planner/3d_gb_optimizer"]
+	path = planner/3d_gb_optimizer
+	url = https://github.com/unicorn-racing/ur-globalplan-3d.git
