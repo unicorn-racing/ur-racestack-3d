@@ -8,7 +8,7 @@ A 1/10 scale RoboRacer (formerly F1TENTH) vehicle is used as the hardware platfo
 
 The 3D stack additionally uses:
 
-- a 3D LiDAR with IMU (3D mapping and GLIL localization)
+- a 3D LiDAR with IMU (3D mapping and localization)
 - an IMU (or the VESC built-in IMU)
 - an ELRS receiver for manual control (optional, a USB joystick also works)
 - [blink(1)](https://blink1.thingm.com/) for the state indicator LED (optional)
@@ -37,8 +37,10 @@ git clone -b ros1 https://github.com/unicorn-racing/ur-elrs-joy.git elrs_joy
 cd ..
 ```
 
-> **Note:** GLIL (`state_estimation/GLIL_unicorn_racing`) and `perception/2.5d_detection` are not public; the stack
-> localizes with GLIL, so without it use another source of `/car_state/odom`.
+> **Note:** `--recurse-submodules` also fetches TDF-Loc (`state_estimation/TDF-Loc`) and RA-Track (`perception/RA-Track`);
+> build them as their READMEs describe. The launch files still start GLIL and `ra_imm`, which are not public: until
+> they are switched, start TDF-Loc yourself and relay its `base_odom` to `/car_state/odom` (as `SE/glil_only.launch`
+> does for GLIL).
 
 ## udev Rules Setup
 To ensure that the USB-connected devices are recognized consistently and accessible without requiring manual reconfiguration, a set of custom udev rules must be installed.

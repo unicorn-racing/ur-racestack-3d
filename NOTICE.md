@@ -19,5 +19,9 @@ Moved out of this repository (ROS 1 versions on a `ros1` branch of the org's dri
 [unicorn-racing/livox_ros_driver2](https://github.com/unicorn-racing/livox_ros_driver2/tree/ros1), `sensors/elrs_joy` →
 [unicorn-racing/ur-elrs-joy](https://github.com/unicorn-racing/ur-elrs-joy/tree/ros1).
 
-Not included: `state_estimation/GLIL_unicorn_racing` (GLIL, LiDAR-inertial localization on a 3D prior map) and
-`perception/2.5d_detection` are separate repositories that are not public.
+Submodules from the same team (MIT): `state_estimation/TDF-Loc` = [unicorn-racing/TDF-Loc](https://github.com/unicorn-racing/TDF-Loc)
+and `perception/RA-Track` = [unicorn-racing/RA-Track](https://github.com/unicorn-racing/RA-Track), forks of the authors' public
+repositories; their own LICENSE and credits apply.
+
+Not included: `state_estimation/GLIL_unicorn_racing` (GLIL, the localization the launch files still use) and
+`perception/2.5d_detection` (the older detection, `ra_imm`) are separate repositories that are not public.
