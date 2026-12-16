@@ -17,7 +17,7 @@
 
 <p align="center">
   🏆&nbsp;&nbsp;<b>1st Place — <a href="https://icra2026-race.roboracer.ai/">ICRA&nbsp;2026 · 27th Roboracer Autonomous Racing Competition</a></b><br/>
-  <sub>Team <a href="https://hmcl-unist.github.io/unicorn-racing/aboutus/">Unicorn Racing</a></sub>
+  <sub>Team <a href="https://unicorn-racing.github.io/aboutus/">Unicorn Racing</a></sub>
 </p>
 
 This branch (`ros1_3d`) contains the 3D race stack of **Team Unicorn Racing**: localization on a 3D prior map, a 3D time-optimal racing line, and slope-aware velocity planning for tracks with slopes and bridges.
